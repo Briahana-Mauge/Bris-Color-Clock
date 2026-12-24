@@ -4,6 +4,17 @@ Bri's Color Clock allows you to see the time of the day in terms of color.
 
 **See it live:** https://briscolorclock.netlify.app/
 
+## Then and now
+
+The same moment, 1:07:58 PM, in both versions:
+
+| Original (v1.0.0, September 2020) | Full Color (v1.1.0, December 2026) |
+| --- | --- |
+| ![The original clock at 1:07:58 PM on a very dark navy screen](screenshots/v1.0.0.jpg) | ![The new clock at 1:07:58 PM on a bright purple screen, with a time format toggle and two color modes](screenshots/v1.1.0.jpg) |
+| `#130758` | `#901efb` |
+
+The original colors are still there in Hex Time mode.
+
 ## How it works
 
 Every color on a screen is a mix of red, green and blue. This clock uses hours for red, minutes for green and seconds for blue, so the color changes every second. The hex code for the current color is shown under the time.
